@@ -1,4 +1,4 @@
-# Advanced-Minimap---CU
+# Advanced-Minimap
 Advanced Minimap mod for Casualties: Unknown
 # Advanced Minimap
 
@@ -32,7 +32,7 @@ Created by **Nikimindstyle**.
 
 Advanced Minimap requires **BepInEx 5** to work.
 
-1. Download the **BepInEx 5** (https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip)
+1. Download the **BepInEx 5** (https://github.com/BepInEx/BepInEx/releases/)
 2. Unzip the file into the game’s root folder. ( C:\Program Files (x86)\Steam\steamapps\common\Casualties Unknown )
 3. Launch and close the game to create the **necessary folders**.
 
