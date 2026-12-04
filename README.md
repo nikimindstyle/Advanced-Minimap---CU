@@ -1,5 +1,4 @@
-# Advanced-Minimap
-Advanced Minimap mod for Casualties: Unknown
+
 # Advanced Minimap
 
 **An advanced mapping modification for Casualties: Unknown.**
